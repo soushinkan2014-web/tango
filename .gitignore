@@ -1,0 +1,7 @@
+# 2026-12-10 移設済み（音声は tango-eiken / tango-b へ）。ここに mp3 を戻すと Pages が 1GB を超えるので入れない
+/eiken/**/*.mp3
+/eiken-listening/**/*.mp3
+/kyotsu-listening/**/*.mp3
+/s/**/*.mp3
+/k/**/*.mp3
+/kt/**/*.mp3
